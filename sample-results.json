@@ -1,0 +1,76 @@
+{
+  "project": "Predictive maintenance — industrial equipment",
+  "data": "Synthetic telemetry; no real machine data.",
+  "evaluation": {
+    "threshold": 0.44999999999999996,
+    "accuracy": 0.6958333333333333,
+    "precision": 0.33066666666666666,
+    "recall": 0.7515151515151515,
+    "f1": 0.45925925925925926,
+    "roc_auc": 0.7883514389174766,
+    "average_precision": 0.4552580749925722,
+    "test_count": 960,
+    "positive_rate": 0.171875
+  },
+  "split": "Separate assets in train, validation and test sets",
+  "feature_importance": {
+    "hours": 0.278,
+    "load": 0.073,
+    "vibration": 0.414,
+    "temperature": 0.146,
+    "pressure": 0.089
+  },
+  "example_reviews": [
+    {
+      "asset": 31,
+      "hours": 17208.472,
+      "load": 0.75,
+      "vibration": 4.678,
+      "temperature": 80.27,
+      "pressure": 92.268,
+      "risk_score": 0.874,
+      "inspection_priority": "review"
+    },
+    {
+      "asset": 172,
+      "hours": 17138.989,
+      "load": 0.908,
+      "vibration": 4.772,
+      "temperature": 82.315,
+      "pressure": 86.309,
+      "risk_score": 0.868,
+      "inspection_priority": "review"
+    },
+    {
+      "asset": 65,
+      "hours": 17314.314,
+      "load": 0.929,
+      "vibration": 4.584,
+      "temperature": 85.284,
+      "pressure": 93.477,
+      "risk_score": 0.863,
+      "inspection_priority": "review"
+    },
+    {
+      "asset": 140,
+      "hours": 17137.551,
+      "load": 0.709,
+      "vibration": 4.484,
+      "temperature": 78.244,
+      "pressure": 92.012,
+      "risk_score": 0.856,
+      "inspection_priority": "review"
+    },
+    {
+      "asset": 31,
+      "hours": 16400.869,
+      "load": 0.812,
+      "vibration": 4.974,
+      "temperature": 77.288,
+      "pressure": 84.323,
+      "risk_score": 0.855,
+      "inspection_priority": "review"
+    }
+  ],
+  "decision": "Prioritize technician review only; never stop machines automatically."
+}
